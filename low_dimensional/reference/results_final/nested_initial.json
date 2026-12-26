@@ -1,0 +1,96 @@
+{
+  "model": "topographic",
+  "outer": 512,
+  "inner": 512,
+  "initial_seed": 450001,
+  "inner_seed": 450002,
+  "bootstrap_seed": 450003,
+  "bootstrap": 1000,
+  "results": [
+    {
+      "label": "terminal_0.3",
+      "threshold": 0.5951380357764909,
+      "p": 0.30376434326171875,
+      "V0": 0.2087223329189472,
+      "fraction": 0.9869061724563821,
+      "ci95": [
+        0.9851069723403105,
+        0.9886658497072114
+      ],
+      "local_multiplier": 1.013267550562611,
+      "conditional_probability_min": 0.158203125,
+      "conditional_probability_max": 0.4609375
+    },
+    {
+      "label": "terminal_0.05",
+      "threshold": 1.0100245361525055,
+      "p": 0.0513153076171875,
+      "V0": 0.048433845057179556,
+      "fraction": 0.9949015750082932,
+      "ci95": [
+        0.9940819325895807,
+        0.9956877951831514
+      ],
+      "local_multiplier": 1.0051245521363903,
+      "conditional_probability_min": 0.009765625,
+      "conditional_probability_max": 0.123046875
+    },
+    {
+      "label": "terminal_0.01",
+      "threshold": 1.2555905293150345,
+      "p": 0.010906219482421875,
+      "V0": 0.0107659640377515,
+      "fraction": 0.99802454062536,
+      "ci95": [
+        0.9975044106288933,
+        0.998513837427276
+      ],
+      "local_multiplier": 1.0019793695387513,
+      "conditional_probability_min": 0.0,
+      "conditional_probability_max": 0.041015625
+    },
+    {
+      "label": "maximum_0.3",
+      "threshold": 1.0980768039095608,
+      "p": 0.3166389465332031,
+      "V0": 0.17439570865519127,
+      "fraction": 0.8059743831261648,
+      "ci95": [
+        0.7689093303590835,
+        0.8414660936947508
+      ],
+      "local_multiplier": 1.2407342229926221,
+      "conditional_probability_min": 0.103515625,
+      "conditional_probability_max": 1.0
+    },
+    {
+      "label": "maximum_0.05",
+      "threshold": 1.4125155924531645,
+      "p": 0.056987762451171875,
+      "V0": 0.044492247519894355,
+      "fraction": 0.8279143509693704,
+      "ci95": [
+        0.7464733345115532,
+        0.9041399123486765
+      ],
+      "local_multiplier": 1.2078544100958533,
+      "conditional_probability_min": 0.005859375,
+      "conditional_probability_max": 1.0
+    },
+    {
+      "label": "maximum_0.01",
+      "threshold": 1.6261606769676078,
+      "p": 0.012836456298828125,
+      "V0": 0.010555536079779996,
+      "fraction": 0.8330019913099503,
+      "ci95": [
+        0.7114401512228196,
+        0.9569193104920272
+      ],
+      "local_multiplier": 1.2004773223019962,
+      "conditional_probability_min": 0.0,
+      "conditional_probability_max": 0.69921875
+    }
+  ],
+  "seconds": 13.491964659000132
+}

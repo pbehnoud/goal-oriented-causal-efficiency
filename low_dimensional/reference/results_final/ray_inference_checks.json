@@ -1,0 +1,46 @@
+{
+  "derivative_checks": [
+    {
+      "p": 0.3,
+      "eta_derivative": -1.7535586173828857,
+      "eta_fd": -1.753558617349308,
+      "rho_derivative": -1.3580554400444744,
+      "rho_fd": -1.3580554400297966
+    },
+    {
+      "p": 0.05,
+      "eta_derivative": -25.633847505880304,
+      "eta_fd": -25.633847514416882,
+      "rho_derivative": -16.403075635944607,
+      "rho_fd": -16.40307562578158
+    },
+    {
+      "p": 0.005,
+      "eta_derivative": -290.97244746238397,
+      "eta_fd": -290.9724474609021,
+      "rho_derivative": -173.72952014202542,
+      "rho_fd": -173.72951846894577
+    }
+  ],
+  "gaussian_coverage": [
+    {
+      "p": 0.3,
+      "N": 20000,
+      "replicates": 200,
+      "coverage": 0.94,
+      "mean_eta": 0.7306174565500965,
+      "truth": 0.7291846721
+    },
+    {
+      "p": 0.005,
+      "N": 20000,
+      "replicates": 200,
+      "coverage": 0.935,
+      "mean_eta": 0.7272274929338198,
+      "truth": 0.7291846721
+    }
+  ],
+  "seed": 460001,
+  "random_only_starts_relative_difference": 8.881784197001252e-16,
+  "status": "PASS"
+}

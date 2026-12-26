@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or the archived results, please cite the accompanying GOCE manuscript and identify the repository revision used."
+type: software
+title: "GOCE: research code for Goal-Oriented Causal Efficiency"
+version: "0.1.0"
+license: MIT
+authors:
+  - family-names: Behnoudfar
+    given-names: Pouria
+    affiliation: "Department of Mathematics, University of Wisconsin–Madison"
+contact:
+  - family-names: Behnoudfar
+    given-names: Pouria
+    email: behnoudfar@wisc.edu
+keywords:
+  - uncertainty quantification
+  - stochastic control
+  - relative entropy
+  - causal intervention
+  - rare events
+  - Lorenz-96
+preferred-citation:
+  type: unpublished
+  title: "Goal-Oriented Causal Efficiency: Information Costs and Statistical Certification"
+  authors:
+    - family-names: Behnoudfar
+      given-names: Pouria
+  year: 2026

@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "reference_files_unchanged": true,
+  "upstream_archive": "GOCE_minor_reproducibility.zip: GOCE_minor_revision/",
+  "files": [
+    {
+      "path": "code/audit_models.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/audit_models.py",
+      "source_sha256": "af08ff6f1e2863d307768b45ef44c891eff04b97e0d23bca02c5e6acef62e9b1",
+      "packaged_sha256": "63be491eb7d03cb5d1a939856d58e77cccb82f73aea5b8e8171b2fd46ad322ab",
+      "adaptation": "External Numba cache configuration; numerical function bodies unchanged."
+    },
+    {
+      "path": "code/check_delivery_uncertainty.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/check_delivery_uncertainty.py",
+      "source_sha256": "f6dc3a20cc075e27d077012470dcc054873c20b19e214f1e742bb2d463f9309c",
+      "packaged_sha256": "8950c4ebc9bbd700c6d102163b42a9acdcd9ad275443b56e1525ea90c058bf88",
+      "adaptation": "Explicit reference/work input set and work outputs; no historical-outcome assertions in general fresh-run analysis; archival outcomes asserted by verify_reference.py."
+    },
+    {
+      "path": "code/check_final_certificates.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/check_final_certificates.py",
+      "source_sha256": "af42b5b960c17219878f6fd0930818522d49a1edadf9d926703080b58b64f9bf",
+      "packaged_sha256": "46fc1e0c35c513c804191ad15d077306f4ddf0062a5ade2958261493978a87a2",
+      "adaptation": "Refactored as a pure recorded-certificate arithmetic checker; optional original paired-binomial coverage diagnostic retained; obsolete whole-historical-archive hash assumptions removed."
+    },
+    {
+      "path": "code/check_full_grid.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/check_full_grid.py",
+      "source_sha256": "f753c9035b56b0982a778b237a7136cdcf246afd02479298798ad7089f8e50b8",
+      "packaged_sha256": "fc934fb5ca8b806d916c00d3679cea00570d8753727c98dea250e1d4a5f2f783",
+      "adaptation": "Portable imports and work-directory inputs/outputs; original calculation retained."
+    },
+    {
+      "path": "code/check_random_only_starts.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/check_random_only_starts.py",
+      "source_sha256": "397ba947ce36d5819e096c534cfb4f0f3edf03b375f29b29c80a7af51291fbb8",
+      "packaged_sha256": "4dd96472514a90240a5904742dee1113f2d1c8a03f3f3971772c88f2e644753c",
+      "adaptation": "Portable imports and work-directory inputs/outputs; original calculation retained."
+    },
+    {
+      "path": "code/compare_directions.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/compare_directions.py",
+      "source_sha256": "72eeeb778c0c6d13f29cdff07816d1d6c0ac5100b45d98653ebb8571d0b7a540",
+      "packaged_sha256": "34c4baab308ef826257e1fa16e4f1e997c15b211adbdfeedc3cd251fdde14655",
+      "adaptation": "Portable imports and work-directory inputs/outputs; original calculation retained."
+    },
+    {
+      "path": "code/goce_estimator.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/goce_estimator.py",
+      "source_sha256": "e6ed4f8e13be3f0d33d8cfe9d572ead2286011dd7829a9d146f9229c30ebf5af",
+      "packaged_sha256": "e6ed4f8e13be3f0d33d8cfe9d572ead2286011dd7829a9d146f9229c30ebf5af",
+      "adaptation": "Import compatibility only; numerical function bodies unchanged."
+    },
+    {
+      "path": "code/make_figure_additions.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/make_figure_additions.py",
+      "source_sha256": "be3104687649bebbfe048fa95472c1b7dd2df915a50980e12a4e738f9e1309c9",
+      "packaged_sha256": "90faa9e1201a4e5c9d5008b21125f92f82deaf3624e4c158349b382a261b3e98",
+      "adaptation": "Only current five statistical additions; explicit input set; current notation/labels and TrueType fonts; remove old PDF-editor and obsolete asset copies."
+    },
+    {
+      "path": "code/make_submission_assets.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/make_submission_assets.py",
+      "source_sha256": "05cbf2b0b15093ee5cec19772f3f5ef69ed32701b82afcaee48e7a825ff82f46",
+      "packaged_sha256": "b4a50f6eab0bde445a301fc740a98113896234d7981ba73736edeccc05bd6d19",
+      "adaptation": "Explicit saved input set; portable output; current eight-column eta/rho endpoint table, certificates and notation; TrueType font embedding; no simulation."
+    },
+    {
+      "path": "code/paths.py",
+      "origin": "new packaging helper",
+      "packaged_sha256": "55894526dfc4cdd11c52c2da1f4603b60b4d5824b55098d44506f82b8838937f"
+    },
+    {
+      "path": "code/ray_inference.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/ray_inference.py",
+      "source_sha256": "09822b46d1c54628cdc192729efbf19c3c0241eacfa35d5ced18f632062f0424",
+      "packaged_sha256": "95a97f94deeff7d24780e335b1b9e81f76d1814cdae354c5d21b32f6b212daa3",
+      "adaptation": "Import compatibility only; numerical function bodies unchanged."
+    },
+    {
+      "path": "code/reproduce_assets.py",
+      "origin": "new packaging helper",
+      "packaged_sha256": "250f12afda05f9ec23d67a5685c22fc568ca0c95ddeb2a742494c488af5baa23"
+    },
+    {
+      "path": "code/run_certified_targets.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/run_certified_targets.py",
+      "source_sha256": "3998c4041c0027f8270e1c02232049415d3dea60e7d8e6c38844c825d755b04c",
+      "packaged_sha256": "7df6effeb3848513a5f8f018be83eed7ede6eddf831e6a91f447842a6139bcd1",
+      "adaptation": "Portable imports and work-directory inputs/outputs; original calculation retained."
+    },
+    {
+      "path": "code/run_nested_initial.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/run_nested_initial.py",
+      "source_sha256": "3dae9f75fd35a928a3afb38f9c7f249e1d5e3a32052fc3d98bc769c907bac638",
+      "packaged_sha256": "45fc3b7eee1f68b74e2cd081a0eb61aa67a1030f028ce00733d6cf6d8ac2a0fe",
+      "adaptation": "Portable imports and work-directory inputs/outputs; original calculation retained."
+    },
+    {
+      "path": "code/run_three_split.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/run_three_split.py",
+      "source_sha256": "03db701c2f1c6f41bb1e816a44cd0eb442038d7e37f07d4cb554f307039b58aa",
+      "packaged_sha256": "93bc5464fd459f03e56d4c7495088ce6c541a79dd8eb2e7eeec461a057e3dbac",
+      "adaptation": "Portable imports and work-directory inputs/outputs; original calculation retained."
+    },
+    {
+      "path": "code/run_validation.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/run_validation.py",
+      "source_sha256": "0f22986af794a68f1619a4dfa4e101445b68500a50bfc220988594cfc7953aeb",
+      "packaged_sha256": "13bef6dee42f27e392f5b2a6847e223d19d1e3a89be630419a41d05a17f10ec5",
+      "adaptation": "Portable paths; omit obsolete variance-ratio and noisy-observation side computations; retain current fitting, validation, refinement and direction calculations."
+    },
+    {
+      "path": "code/test_implementation.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/test_implementation.py",
+      "source_sha256": "5caa8d1ccd7f28f3e45e5b87cd4bdb34b1a4e3795d2eaa0126b49c20aaff00f5",
+      "packaged_sha256": "23d0f82428abcd3b81aa7c65a60757e17aa1e54a5c6b2d97b8c86f90b2f65bd6",
+      "adaptation": "Portable imports and work-directory inputs/outputs; original calculation retained."
+    },
+    {
+      "path": "code/test_ray_inference.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/code/test_ray_inference.py",
+      "source_sha256": "db6ad95cdcb43fb9facf0cb29abd34a86e406633ef98a31a549e4b00c9038ffe",
+      "packaged_sha256": "df65d5c21a8041b0016bc058af10fb4843358de08b3166f67da697f415d8441b",
+      "adaptation": "Portable path; optional deterministic derivatives-only exit; original coverage calculation preserved for default invocation."
+    },
+    {
+      "path": "code/validate_analytic.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/validate_analytic.py",
+      "source_sha256": "cbcaf6e61642e153895c8534f841b7d2969bc7ef11c78574e72e41c5ab74e9d4",
+      "packaged_sha256": "8ba5f6b58b975038de8f69f4e9f8260a38b375acec1d7f46a3bd8d7b436667e9",
+      "adaptation": "Portable imports and work-directory inputs/outputs; original calculation retained."
+    },
+    {
+      "path": "code/verify_reference.py",
+      "origin": "new packaging helper",
+      "packaged_sha256": "e060f14e3dca02bbbe12803f30217dc9809d30860420e929dfe916ae158b5906"
+    },
+    {
+      "path": "legacy_parity/dyad_sim.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/original_code/dyad_sim.py",
+      "source_sha256": "c751935ce62a99334cff49002a2fbb92881063767a8703763d10a2afdac0b040",
+      "packaged_sha256": "c751935ce62a99334cff49002a2fbb92881063767a8703763d10a2afdac0b040",
+      "adaptation": "Byte-identical original equation/noise-ordering comparator; not used as the production engine."
+    },
+    {
+      "path": "legacy_parity/four_start_estimator.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/original_code/goce_estimator.py",
+      "source_sha256": "409cbd59113164b5c70202951786a85edbcc9d4636d17ebd70ef1c3d24387ca8",
+      "packaged_sha256": "d15594a39005f6cf3030d5d6bab700dac62dec5c8a106ff037c4c8e537734c10",
+      "adaptation": "Historical four-start solver retained; correct empirical-lower-bound comments and add scope docstring; algorithm unchanged."
+    },
+    {
+      "path": "legacy_parity/spekf_sim.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/original_code/spekf_sim.py",
+      "source_sha256": "93319e38033427305426cf9900a00464c7e36a186850e145bf68adb120a8cbc2",
+      "packaged_sha256": "93319e38033427305426cf9900a00464c7e36a186850e145bf68adb120a8cbc2",
+      "adaptation": "Byte-identical original equation/noise-ordering comparator; not used as the production engine."
+    },
+    {
+      "path": "legacy_parity/topo_sim.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/original_code/topo_sim.py",
+      "source_sha256": "0ecc28a455f566e4bd6dde546637508ac97fae5f2908c7266f50e1f847ed291f",
+      "packaged_sha256": "0ecc28a455f566e4bd6dde546637508ac97fae5f2908c7266f50e1f847ed291f",
+      "adaptation": "Byte-identical original equation/noise-ordering comparator; not used as the production engine."
+    },
+    {
+      "path": "illustrations/make_goalgrid_fig.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/historical_archive/scripts/make_goalgrid_fig.py",
+      "source_sha256": "5e8eda6536bdb78e7fa21e04202fac962c8bbd1716620d7807cc4d6912c81248",
+      "packaged_sha256": "f9ee3ca755c2d2d680e1acd81ada90ceee3b25f882fc20287bde6e07cb6c5c7a",
+      "adaptation": "Portable work outputs/imports; guarded main; TrueType fonts; current occupation/controlled-component labels and [0,4] window; original clipped illustrative simulation retained."
+    },
+    {
+      "path": "illustrations/make_trajectory_fig.py",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/historical_archive/scripts/make_trajectory_fig.py",
+      "source_sha256": "7b7a3049e290a3b74f6b88bb7a6254d7794fe9e0d83934c28ea3a0b1a2042ea8",
+      "packaged_sha256": "2d4600e4a57b98d5b38c7ab0d8fd0fb95e41cb8ca3250959efebee25be6c036f",
+      "adaptation": "Portable work outputs/imports; guarded main; TrueType fonts; current occupation/controlled-component labels and [0,4] window; original clipped illustrative simulation retained."
+    },
+    {
+      "path": "reference/illustrations/fig_goalgrid.pdf",
+      "origin": "current publication project/figures_added/fig_goalgrid.pdf",
+      "source_sha256": "4d3d1f3115b3eb09f50ccb8ca60831085535edd43316f92d59147be98d4306cf",
+      "packaged_sha256": "4d3d1f3115b3eb09f50ccb8ca60831085535edd43316f92d59147be98d4306cf",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/illustrations/fig_trajectories.pdf",
+      "origin": "current publication project/figures_added/fig_trajectories.pdf",
+      "source_sha256": "96ed15d93c8f7d7a23a0b427831abe267ad820f1b384845265a7e03352b5e8e1",
+      "packaged_sha256": "96ed15d93c8f7d7a23a0b427831abe267ad820f1b384845265a7e03352b5e8e1",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results/dyad_calibrated_directions.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results/dyad_calibrated_directions.json",
+      "source_sha256": "8788ad7cf880e27fe0f46e9e3d6a48e8363ce40a2d36bf0157c2aa165c19f30a",
+      "packaged_sha256": "8788ad7cf880e27fe0f46e9e3d6a48e8363ce40a2d36bf0157c2aa165c19f30a",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results/dyad_independent_validation.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results/dyad_independent_validation.json",
+      "source_sha256": "17ebdd97827cb1cf231a5f6f49ba2da53add10c12c8ce7cfa404bd4b20c8d0c4",
+      "packaged_sha256": "17ebdd97827cb1cf231a5f6f49ba2da53add10c12c8ce7cfa404bd4b20c8d0c4",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results/environment.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results/environment.json",
+      "source_sha256": "1d7e5934c57b5ddf3e10eb11c6d99e2afd30ce7104055be82dab6f8b1f9cc928",
+      "packaged_sha256": "1d7e5934c57b5ddf3e10eb11c6d99e2afd30ce7104055be82dab6f8b1f9cc928",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results/implementation_checks.txt",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results/implementation_checks.txt",
+      "source_sha256": "817130f7b29d131ebf85fdd84c8f62adc201205e81e97386e65970ca714ef98d",
+      "packaged_sha256": "817130f7b29d131ebf85fdd84c8f62adc201205e81e97386e65970ca714ef98d",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results/spekf_calibrated_directions.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results/spekf_calibrated_directions.json",
+      "source_sha256": "6bf1a401640a6cee55c1dd165647a71f8ea2877aa4c71b87f1a0785f67989db3",
+      "packaged_sha256": "6bf1a401640a6cee55c1dd165647a71f8ea2877aa4c71b87f1a0785f67989db3",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results/spekf_independent_validation.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results/spekf_independent_validation.json",
+      "source_sha256": "cd70b2bce2361865fd0aea194a84254d577ee67ba29dfbb43c13816e660a1091",
+      "packaged_sha256": "cd70b2bce2361865fd0aea194a84254d577ee67ba29dfbb43c13816e660a1091",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results/topographic_calibrated_directions.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results/topographic_calibrated_directions.json",
+      "source_sha256": "1f754a10d8e7d56174b12221cc5b6ac5cd497a0f830fec47e906918c7db54df2",
+      "packaged_sha256": "1f754a10d8e7d56174b12221cc5b6ac5cd497a0f830fec47e906918c7db54df2",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results/topographic_independent_validation.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results/topographic_independent_validation.json",
+      "source_sha256": "a6a531b6c916075842b0f0c91cc21bafc2f00a63db15fb4e3cf757d78f1e7172",
+      "packaged_sha256": "a6a531b6c916075842b0f0c91cc21bafc2f00a63db15fb4e3cf757d78f1e7172",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results_final/analytic_checks.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results_final/analytic_checks.json",
+      "source_sha256": "e09c855bfa547470c7d914fa3d4a9a2f9a46fa8dadd760ac47887b0562f961ab",
+      "packaged_sha256": "e09c855bfa547470c7d914fa3d4a9a2f9a46fa8dadd760ac47887b0562f961ab",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results_final/certified_targets.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results_final/certified_targets.json",
+      "source_sha256": "a5739d3a65db099e592ea9481e1bf273b19c156989f9178b6a5460c638f1d271",
+      "packaged_sha256": "a5739d3a65db099e592ea9481e1bf273b19c156989f9178b6a5460c638f1d271",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results_final/delivery_uncertainty_check.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results_final/delivery_uncertainty_check.json",
+      "source_sha256": "8897a15fed743a2036cf9d835eda938dc3e5f40ec4ac45aae5a43bbc24116e20",
+      "packaged_sha256": "8897a15fed743a2036cf9d835eda938dc3e5f40ec4ac45aae5a43bbc24116e20",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results_final/dyad_three_split_0.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results_final/dyad_three_split_0.json",
+      "source_sha256": "2808a504fd2fce043e8e863be8d0329909502c92e1f1a691d0b4ba1e65016f4d",
+      "packaged_sha256": "2808a504fd2fce043e8e863be8d0329909502c92e1f1a691d0b4ba1e65016f4d",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results_final/full_grid_spekf.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results_final/full_grid_spekf.json",
+      "source_sha256": "4860dc2652ef8a82033051534fcc3c1cc5b072e9181ff1f80c87d371022620f0",
+      "packaged_sha256": "4860dc2652ef8a82033051534fcc3c1cc5b072e9181ff1f80c87d371022620f0",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results_final/nested_initial.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results_final/nested_initial.json",
+      "source_sha256": "b30bc0c67bebdcab3c399a7bc9c70e38a2343517b42e85ee6cca0059e1bf8ede",
+      "packaged_sha256": "b30bc0c67bebdcab3c399a7bc9c70e38a2343517b42e85ee6cca0059e1bf8ede",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results_final/random_only_starts.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results_final/random_only_starts.json",
+      "source_sha256": "5dc7727992cc05bc8d38d0b0425c2f2778cdf28d9639372cfb8f116061432ab3",
+      "packaged_sha256": "5dc7727992cc05bc8d38d0b0425c2f2778cdf28d9639372cfb8f116061432ab3",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results_final/ray_inference_checks.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results_final/ray_inference_checks.json",
+      "source_sha256": "ea128a38d498bd622a41be6009d8cd795cd698517da6fdc86b777d2239926ecf",
+      "packaged_sha256": "ea128a38d498bd622a41be6009d8cd795cd698517da6fdc86b777d2239926ecf",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results_final/spekf_three_split_0.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results_final/spekf_three_split_0.json",
+      "source_sha256": "d1e03aa510476c2b7ac823a46afb208be7fba05a1abe32d8020fbecd1f1905c2",
+      "packaged_sha256": "d1e03aa510476c2b7ac823a46afb208be7fba05a1abe32d8020fbecd1f1905c2",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results_final/topographic_three_split_0.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results_final/topographic_three_split_0.json",
+      "source_sha256": "3817817c372c34344fb4a63c98b627e0ced21d90828680b498d3bd502486262e",
+      "packaged_sha256": "3817817c372c34344fb4a63c98b627e0ced21d90828680b498d3bd502486262e",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results_final/topographic_three_split_1.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results_final/topographic_three_split_1.json",
+      "source_sha256": "54ba6fc435ea840cb4120ecdef8fda70ee1853dfa695f5f64715a1bbc3ef40d8",
+      "packaged_sha256": "54ba6fc435ea840cb4120ecdef8fda70ee1853dfa695f5f64715a1bbc3ef40d8",
+      "adaptation": "Byte-identical supplied file."
+    },
+    {
+      "path": "reference/results_final/topographic_three_split_2.json",
+      "origin": "GOCE_minor_reproducibility/GOCE_minor_revision/results_final/topographic_three_split_2.json",
+      "source_sha256": "fe0fdbbaadc861014e207fdb417dddc33adf5753c3d877fe6cca697e584b5644",
+      "packaged_sha256": "fe0fdbbaadc861014e207fdb417dddc33adf5753c3d877fe6cca697e584b5644",
+      "adaptation": "Byte-identical supplied file."
+    }
+  ],
+  "omitted_items": [
+    "Old manuscript, review and PDF-specific audit files",
+    "Unrelated historical experiment scripts and results",
+    "Whole-historical-archive certificate_checks.json; replaced by selected-reference checks and exact certificate arithmetic",
+    "Obsolete variance-ratio/noisy-observation computations in fresh fitting runs; their original recorded JSON fields remain unchanged"
+  ],
+  "missing_dependencies": [],
+  "interface": {
+    "GOCE_WORKDIR": "Shared base directory; low_dimensional subdirectory",
+    "GOCE_INPUTS": "work default or explicit reference; no automatic fallback",
+    "reference": "immutable",
+    "large_ensemble_caches": "Not shipped; generated by run_validation.py"
+  },
+  "omitted_calculation_rng_assessment": {
+    "position": "After every retained fitting/heldout/direct/refinement/direction stage",
+    "variance_ratio": "No random draws",
+    "observation_noise": "Separate default_rng(731) and default_rng(732) generators",
+    "retained_stream_effect": "None",
+    "unavoidable_changes_in_fresh_runs": [
+      "omitted compatibility fields",
+      "elapsed total timing",
+      "result JSON bytes and source hashes"
+    ]
+  }
+}

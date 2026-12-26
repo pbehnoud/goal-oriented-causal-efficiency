@@ -1,0 +1,6 @@
+# Numerical versions used for the archived paper computations.
+# Quick examples and packaging checks also run with these on Python 3.12.
+numpy==2.3.5
+scipy==1.17.0
+numba==0.65.1
+matplotlib==3.10.8

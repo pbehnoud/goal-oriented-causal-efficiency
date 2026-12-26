@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "model": "dyad",
+      "label": "terminal_0.05",
+      "reference_J": 0.039085395840505924,
+      "random_only_J": 0.039085395840394103,
+      "relative_difference": -2.860933712156566e-12,
+      "starts_accepted": 6,
+      "starts_total": 6
+    },
+    {
+      "model": "dyad",
+      "label": "maximum_0.01",
+      "reference_J": 0.03074915332694806,
+      "random_only_J": 0.030749153326948525,
+      "relative_difference": 1.509903313490213e-14,
+      "starts_accepted": 6,
+      "starts_total": 6
+    },
+    {
+      "model": "topographic",
+      "label": "terminal_0.05",
+      "reference_J": 0.03720482754688686,
+      "random_only_J": 0.037204827546893846,
+      "relative_difference": 1.8784973576657649e-13,
+      "starts_accepted": 6,
+      "starts_total": 6
+    },
+    {
+      "model": "topographic",
+      "label": "maximum_0.01",
+      "reference_J": 0.05818598618571833,
+      "random_only_J": 0.05818598618571725,
+      "relative_difference": -1.865174681370263e-14,
+      "starts_accepted": 6,
+      "starts_total": 6
+    },
+    {
+      "model": "spekf",
+      "label": "terminal_0.05",
+      "reference_J": 0.03855849061138772,
+      "random_only_J": 0.038558490611342186,
+      "relative_difference": -1.1808332089913165e-12,
+      "starts_accepted": 6,
+      "starts_total": 6
+    },
+    {
+      "model": "spekf",
+      "label": "maximum_0.01",
+      "reference_J": 0.04034309260722729,
+      "random_only_J": 0.04034309260722642,
+      "relative_difference": -2.1649348980190553e-14,
+      "starts_accepted": 6,
+      "starts_total": 6
+    }
+  ],
+  "seed": 495001,
+  "seconds": 56.91961408299994
+}

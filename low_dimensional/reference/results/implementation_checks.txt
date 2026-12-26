@@ -1,0 +1,1 @@
+PASS: Bernoulli endpoints, equations/noise ordering versus all three supplied simulators, synthetic solve.

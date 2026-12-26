@@ -1,0 +1,432 @@
+{
+  "source_hashes": {
+    "results_final/dyad_three_split_0.json": "2808a504fd2fce043e8e863be8d0329909502c92e1f1a691d0b4ba1e65016f4d",
+    "results_final/topographic_three_split_0.json": "3817817c372c34344fb4a63c98b627e0ced21d90828680b498d3bd502486262e",
+    "results_final/spekf_three_split_0.json": "d1e03aa510476c2b7ac823a46afb208be7fba05a1abe32d8020fbecd1f1905c2"
+  },
+  "rows": [
+    {
+      "model": "dyad",
+      "label": "terminal_0.3",
+      "delta": 0.15,
+      "uplift_fraction": 1.0072666666666668,
+      "test_ci95_fraction": [
+        0.9967684128394285,
+        1.017764920493905
+      ],
+      "test_interval_excludes_one": false,
+      "calibration_se_fraction": 0.00943296865174551,
+      "test_se_fraction": 0.005356251952672525,
+      "combined_se_fraction": 0.010847595704363328,
+      "test_only_z": 1.3566700616166838,
+      "combined_z": 0.669887306340499,
+      "log_eta_se": 0.017144069566573102,
+      "log_eta_variance_terms": {
+        "baseline": 3.2976206484496148e-06,
+        "cost": 0.00031399607580017346,
+        "covariance": -2.3374575145125075e-05,
+        "total": 0.00029391912130349797
+      }
+    },
+    {
+      "model": "dyad",
+      "label": "terminal_0.005",
+      "delta": 0.0025,
+      "uplift_fraction": 1.132,
+      "test_ci95_fraction": [
+        1.0387072075370576,
+        1.2252927924629424
+      ],
+      "test_interval_excludes_one": true,
+      "calibration_se_fraction": 0.033528954441017514,
+      "test_se_fraction": 0.04759836350150118,
+      "combined_se_fraction": 0.05822194598198232,
+      "test_only_z": 2.7732045870828506,
+      "combined_z": 2.2671863293756864,
+      "log_eta_se": 0.018870326597254936,
+      "log_eta_variance_terms": {
+        "baseline": 0.0021406813484646328,
+        "cost": 0.0031791239454312826,
+        "covariance": -0.004963716068008852,
+        "total": 0.00035608922588706293
+      }
+    },
+    {
+      "model": "dyad",
+      "label": "maximum_0.3",
+      "delta": 0.15,
+      "uplift_fraction": 1.0118666666666667,
+      "test_ci95_fraction": [
+        1.0013663386437,
+        1.0223669946896334
+      ],
+      "test_interval_excludes_one": true,
+      "calibration_se_fraction": 0.009118682891267915,
+      "test_se_fraction": 0.00535731021579936,
+      "combined_se_fraction": 0.010575970424495823,
+      "test_only_z": 2.2150419125759133,
+      "combined_z": 1.1220404549526148,
+      "log_eta_se": 0.015970736860217365,
+      "log_eta_variance_terms": {
+        "baseline": 3.348467182732391e-06,
+        "cost": 0.00027455102959388127,
+        "covariance": -2.283506091830835e-05,
+        "total": 0.00025506443585830534
+      }
+    },
+    {
+      "model": "dyad",
+      "label": "maximum_0.005",
+      "delta": 0.0025,
+      "uplift_fraction": 1.054,
+      "test_ci95_fraction": [
+        0.9639581893612178,
+        1.1440418106387822
+      ],
+      "test_interval_excludes_one": false,
+      "calibration_se_fraction": 0.0396266739566736,
+      "test_se_fraction": 0.04593969930550112,
+      "combined_se_fraction": 0.060669014011671345,
+      "test_only_z": 1.1754539280045688,
+      "combined_z": 0.8900754508654397,
+      "log_eta_se": 0.039668336216025266,
+      "log_eta_variance_terms": {
+        "baseline": 0.0020906694134221865,
+        "cost": 0.004147636697662892,
+        "covariance": -0.004664729212937464,
+        "total": 0.0015735768981476154
+      }
+    },
+    {
+      "model": "dyad",
+      "label": "occupation_0.5",
+      "delta": 0.09709,
+      "uplift_fraction": 1.0247193325780204,
+      "test_ci95_fraction": [
+        1.0111958328572905,
+        1.0382428322987503
+      ],
+      "test_interval_excludes_one": true,
+      "calibration_se_fraction": 0.00815066536623712,
+      "test_se_fraction": 0.006899744755474433,
+      "combined_se_fraction": 0.010678943000272745,
+      "test_only_z": 3.5826444968717777,
+      "combined_z": 2.3147733420235546,
+      "log_eta_se": 0.013061344405900906,
+      "log_eta_variance_terms": {
+        "baseline": 1.6629045525822532e-05,
+        "cost": 0.00022188911947159737,
+        "covariance": -6.791944730786109e-05,
+        "total": 0.00017059871768955882
+      }
+    },
+    {
+      "model": "dyad",
+      "label": "occupation_0.9",
+      "delta": 0.003065,
+      "uplift_fraction": 0.9755301794453507,
+      "test_ci95_fraction": [
+        0.8971964123612312,
+        1.0538639465294704
+      ],
+      "test_interval_excludes_one": false,
+      "calibration_se_fraction": 0.031033570359837184,
+      "test_se_fraction": 0.03996620769597943,
+      "combined_se_fraction": 0.05060020006756031,
+      "test_only_z": -0.6122627580977843,
+      "combined_z": -0.48359137951979786,
+      "log_eta_se": 0.025911072157158727,
+      "log_eta_variance_terms": {
+        "baseline": 0.0016064225810366558,
+        "cost": 0.002852279938967707,
+        "covariance": -0.0037873188596708766,
+        "total": 0.000671383660333486
+      }
+    },
+    {
+      "model": "topographic",
+      "label": "terminal_0.3",
+      "delta": 0.15,
+      "uplift_fraction": 0.9892333333333333,
+      "test_ci95_fraction": [
+        0.9788468733577451,
+        0.9996197933089215
+      ],
+      "test_interval_excludes_one": true,
+      "calibration_se_fraction": 0.006252184869306195,
+      "test_se_fraction": 0.005299214273259302,
+      "combined_se_fraction": 0.008195821347119301,
+      "test_only_z": -2.031747748151467,
+      "combined_z": -1.3136775694178608,
+      "log_eta_se": 0.011033499247313222,
+      "log_eta_variance_terms": {
+        "baseline": 3.060898596444303e-06,
+        "cost": 0.0001412230471465881,
+        "covariance": -2.254584010257093e-05,
+        "total": 0.00012173810564046147
+      }
+    },
+    {
+      "model": "topographic",
+      "label": "terminal_0.005",
+      "delta": 0.0025,
+      "uplift_fraction": 0.97,
+      "test_ci95_fraction": [
+        0.8837754770025266,
+        1.0562245229974734
+      ],
+      "test_interval_excludes_one": false,
+      "calibration_se_fraction": 0.032682165142789474,
+      "test_se_fraction": 0.04399210357013952,
+      "combined_se_fraction": 0.05480355002138497,
+      "test_only_z": -0.6819405658147039,
+      "combined_z": -0.5474097934950135,
+      "log_eta_se": 0.022484225457643316,
+      "log_eta_variance_terms": {
+        "baseline": 0.001970968910775115,
+        "cost": 0.003090403269966812,
+        "covariance": -0.004555831786311791,
+        "total": 0.0005055403944301366
+      }
+    },
+    {
+      "model": "topographic",
+      "label": "maximum_0.3",
+      "delta": 0.15,
+      "uplift_fraction": 1.0041333333333333,
+      "test_ci95_fraction": [
+        0.9936794179096297,
+        1.014587248757037
+      ],
+      "test_interval_excludes_one": false,
+      "calibration_se_fraction": 0.011039171602387859,
+      "test_se_fraction": 0.0053336303182162145,
+      "combined_se_fraction": 0.012260135482055725,
+      "test_only_z": 0.7749568467871903,
+      "combined_z": 0.3371360242619715,
+      "log_eta_se": 0.018656302564534724,
+      "log_eta_variance_terms": {
+        "baseline": 3.261996501782355e-06,
+        "cost": 0.00036621563846464804,
+        "covariance": -2.1420009586965355e-05,
+        "total": 0.00034805762537946504
+      }
+    },
+    {
+      "model": "topographic",
+      "label": "maximum_0.005",
+      "delta": 0.0025,
+      "uplift_fraction": 0.996,
+      "test_ci95_fraction": [
+        0.9086303787124745,
+        1.0833696212875255
+      ],
+      "test_interval_excludes_one": false,
+      "calibration_se_fraction": 0.052007076531792866,
+      "test_se_fraction": 0.04457633739159461,
+      "combined_se_fraction": 0.0684966120668244,
+      "test_only_z": -0.08973370703072292,
+      "combined_z": -0.0583970488364835,
+      "log_eta_se": 0.06297127065088372,
+      "log_eta_variance_terms": {
+        "baseline": 0.0021311271707497637,
+        "cost": 0.006323661955627967,
+        "covariance": -0.004489408198990855,
+        "total": 0.003965380927386875
+      }
+    },
+    {
+      "model": "topographic",
+      "label": "occupation_0.5",
+      "delta": 0.082845,
+      "uplift_fraction": 0.9857565332850504,
+      "test_ci95_fraction": [
+        0.9712690012758863,
+        1.0002440652942144
+      ],
+      "test_interval_excludes_one": false,
+      "calibration_se_fraction": 0.007408549840208072,
+      "test_se_fraction": 0.007391597963859164,
+      "combined_se_fraction": 0.010465291739563403,
+      "test_only_z": -1.9269807130463945,
+      "combined_z": -1.361019555824043,
+      "log_eta_se": 0.010404600634001988,
+      "log_eta_variance_terms": {
+        "baseline": 2.4528815498101952e-05,
+        "cost": 0.0001725661309162872,
+        "covariance": -8.883923206131459e-05,
+        "total": 0.00010825571435307455
+      }
+    },
+    {
+      "model": "topographic",
+      "label": "occupation_0.9",
+      "delta": 0.00104,
+      "uplift_fraction": 0.9423076923076924,
+      "test_ci95_fraction": [
+        0.8104489438901551,
+        1.0741664407252296
+      ],
+      "test_interval_excludes_one": false,
+      "calibration_se_fraction": 0.04993079248475153,
+      "test_se_fraction": 0.06727487164160065,
+      "combined_se_fraction": 0.083779427024474,
+      "test_only_z": -0.8575610221845826,
+      "combined_z": -0.6886214162750758,
+      "log_eta_se": 0.03270851289501788,
+      "log_eta_variance_terms": {
+        "baseline": 0.004888830562898483,
+        "cost": 0.0072535104747882325,
+        "covariance": -0.011072494221883156,
+        "total": 0.0010698468158035594
+      }
+    },
+    {
+      "model": "spekf",
+      "label": "terminal_0.3",
+      "delta": 0.15,
+      "uplift_fraction": 0.9929333333333333,
+      "test_ci95_fraction": [
+        0.9825304483987631,
+        1.0033362182679035
+      ],
+      "test_interval_excludes_one": false,
+      "calibration_se_fraction": 0.009545837860434794,
+      "test_se_fraction": 0.005307594354372509,
+      "combined_se_fraction": 0.010922159964415338,
+      "test_only_z": -1.3314255376063229,
+      "combined_z": -0.6470026706887717,
+      "log_eta_se": 0.01696475267894545,
+      "log_eta_variance_terms": {
+        "baseline": 3.268995910574256e-06,
+        "cost": 0.0003072545993532603,
+        "covariance": -2.272076180604766e-05,
+        "total": 0.00028780283345778687
+      }
+    },
+    {
+      "model": "spekf",
+      "label": "terminal_0.005",
+      "delta": 0.0025,
+      "uplift_fraction": 0.9480000000000001,
+      "test_ci95_fraction": [
+        0.8627565391023678,
+        1.0332434608976322
+      ],
+      "test_interval_excludes_one": false,
+      "calibration_se_fraction": 0.03204262803320189,
+      "test_se_fraction": 0.043491561682465346,
+      "combined_se_fraction": 0.054020791819944874,
+      "test_only_z": -1.1956342331336653,
+      "combined_z": -0.962592332473016,
+      "log_eta_se": 0.01610729398495347,
+      "log_eta_variance_terms": {
+        "baseline": 0.0020414256195232998,
+        "cost": 0.0029422986347769466,
+        "covariance": -0.004724279334782525,
+        "total": 0.0002594449195177208
+      }
+    },
+    {
+      "model": "spekf",
+      "label": "maximum_0.3",
+      "delta": 0.15,
+      "uplift_fraction": 1.0190000000000001,
+      "test_ci95_fraction": [
+        1.0084856955427122,
+        1.0295143044572883
+      ],
+      "test_interval_excludes_one": true,
+      "calibration_se_fraction": 0.01070690037216006,
+      "test_se_fraction": 0.0053644410496367445,
+      "combined_se_fraction": 0.011975597828684337,
+      "test_only_z": 3.541841512320603,
+      "combined_z": 1.5865596249809524,
+      "log_eta_se": 0.01879274317904376,
+      "log_eta_variance_terms": {
+        "baseline": 3.1080711264057267e-06,
+        "cost": 0.00037162597449286227,
+        "covariance": -2.1566849425772352e-05,
+        "total": 0.0003531671961934957
+      }
+    },
+    {
+      "model": "spekf",
+      "label": "maximum_0.005",
+      "delta": 0.0025,
+      "uplift_fraction": 1.0619999999999998,
+      "test_ci95_fraction": [
+        0.9717894936156253,
+        1.1522105063843746
+      ],
+      "test_interval_excludes_one": false,
+      "calibration_se_fraction": 0.0428283689237141,
+      "test_se_fraction": 0.0460257685634565,
+      "combined_se_fraction": 0.06287002908002047,
+      "test_only_z": 1.3470714761562204,
+      "combined_z": 0.9861614652839876,
+      "log_eta_se": 0.04756041584464215,
+      "log_eta_variance_terms": {
+        "baseline": 0.0020169282701898356,
+        "cost": 0.0046044794122789365,
+        "covariance": -0.004359414527153499,
+        "total": 0.002261993155315273
+      }
+    },
+    {
+      "model": "spekf",
+      "label": "occupation_0.5",
+      "delta": 0.097215,
+      "uplift_fraction": 1.009669289718665,
+      "test_ci95_fraction": [
+        0.9962561316267663,
+        1.0230824478105636
+      ],
+      "test_interval_excludes_one": false,
+      "calibration_se_fraction": 0.009171532393503627,
+      "test_se_fraction": 0.006843448006070718,
+      "combined_se_fraction": 0.011443329369413417,
+      "test_only_z": 1.4129265992943092,
+      "combined_z": 0.8449717216485719,
+      "log_eta_se": 0.015046449872194986,
+      "log_eta_variance_terms": {
+        "baseline": 1.6148504527498767e-05,
+        "cost": 0.0002759947938949317,
+        "covariance": -6.574764466595374e-05,
+        "total": 0.00022639565375647672
+      }
+    },
+    {
+      "model": "spekf",
+      "label": "occupation_0.9",
+      "delta": 0.009125,
+      "uplift_fraction": 0.989041095890411,
+      "test_ci95_fraction": [
+        0.9436193063565106,
+        1.0344628854243114
+      ],
+      "test_interval_excludes_one": false,
+      "calibration_se_fraction": 0.019962630326088474,
+      "test_se_fraction": 0.023174382415255317,
+      "combined_se_fraction": 0.030586902586966242,
+      "test_only_z": -0.47288872312622704,
+      "combined_z": -0.3582874754457422,
+      "log_eta_se": 0.020901082186091678,
+      "log_eta_variance_terms": {
+        "baseline": 0.0005071349480131255,
+        "cost": 0.0011956692893690033,
+        "covariance": -0.001265949000832369,
+        "total": 0.0004368552365497597
+      }
+    }
+  ],
+  "N_comparisons": 18,
+  "test_only_exclusions": 5,
+  "combined_pointwise_exclusions": 2,
+  "bonferroni_critical_z": 2.991316115183781,
+  "combined_bonferroni_exclusions": 0,
+  "max_abs_combined_z": 2.3147733420235546,
+  "scope": "First-order conditional-on-A B-plus-C diagnostic; not a finite-sample certificate. The 18 goals share paths, so exclusion counts are not independent binomial trials.",
+  "new_simulations": false,
+  "changed_controls": false
+}

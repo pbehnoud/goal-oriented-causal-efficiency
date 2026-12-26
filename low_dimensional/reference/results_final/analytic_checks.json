@@ -1,0 +1,128 @@
+{
+  "provenance": "Independent analytic checks; no nonlinear ensemble replication.",
+  "linear_gaussian": {
+    "W": 1.3104613403319778,
+    "variance": 1.7971597463024258,
+    "variance_fraction": 0.7291846721073028
+  },
+  "indicator_comparison": [
+    {
+      "p": 0.3,
+      "exact_rho": 0.4569776048452814,
+      "local_rho": 0.4197678442051989,
+      "linearized_cost_rho": 0.39037421298740094,
+      "sobol": 0.5056013456038354,
+      "unrestricted_cost": 0.04982016739938552,
+      "restricted_cost": 0.10902102613158277
+    },
+    {
+      "p": 0.05,
+      "exact_rho": 0.19862802229096246,
+      "local_rho": 0.16329070357845946,
+      "linearized_cost_rho": 0.14251142149368548,
+      "sobol": 0.38884823051604406,
+      "unrestricted_cost": 0.005741754557113111,
+      "restricted_cost": 0.02890707207818964
+    },
+    {
+      "p": 0.005,
+      "exact_rho": 0.03856283236415821,
+      "local_rho": 0.030645421262483125,
+      "linearized_cost_rho": 0.026546828573845063,
+      "sobol": 0.25178526556968034,
+      "unrestricted_cost": 0.0005441316480432907,
+      "restricted_cost": 0.014110261479367572
+    }
+  ],
+  "remainder_identity": [
+    {
+      "score_variance": 0.01,
+      "quadrature": 5.016708416805758e-05,
+      "formula": 5.016708416805821e-05
+    },
+    {
+      "score_variance": 0.2,
+      "quadrature": 0.02140275816016985,
+      "formula": 0.021402758160169844
+    },
+    {
+      "score_variance": 1.0,
+      "quadrature": 0.7182818284590458,
+      "formula": 0.7182818284590451
+    },
+    {
+      "score_variance": 2.0,
+      "quadrature": 4.389056098930656,
+      "formula": 4.38905609893065
+    }
+  ],
+  "symmetric_event": {
+    "maximum_bound_violation": -0.0013194133622752187,
+    "second_order_response_ratio": 0.9999999374322176
+  },
+  "conditional_projection": {
+    "baseline": 0.33,
+    "target": 0.4566954880043518,
+    "unrestricted_cost": 0.03451057121127492,
+    "fixed_initial_cost": 0.044999195566473055,
+    "dual_cost": 0.04499919556647296
+  },
+  "relative_rare_asymptotic": [
+    {
+      "lambda": 0.5,
+      "p": 0.0001,
+      "exact_over_asymptotic": 0.8297666012004863
+    },
+    {
+      "lambda": 0.5,
+      "p": 1e-12,
+      "exact_over_asymptotic": 0.9234213036213006
+    },
+    {
+      "lambda": 0.5,
+      "p": 1e-100,
+      "exact_over_asymptotic": 0.9861711630684731
+    },
+    {
+      "lambda": -0.5,
+      "p": 0.0001,
+      "exact_over_asymptotic": 0.8860752091547506
+    },
+    {
+      "lambda": -0.5,
+      "p": 1e-12,
+      "exact_over_asymptotic": 0.9429165189577041
+    },
+    {
+      "lambda": -0.5,
+      "p": 1e-100,
+      "exact_over_asymptotic": 0.9885511940001963
+    },
+    {
+      "lambda": 1.0,
+      "p": 0.0001,
+      "exact_over_asymptotic": 0.8147457418888184
+    },
+    {
+      "lambda": 1.0,
+      "p": 1e-12,
+      "exact_over_asymptotic": 0.918283775653548
+    },
+    {
+      "lambda": 1.0,
+      "p": 1e-100,
+      "exact_over_asymptotic": 0.9855474574399194
+    }
+  ],
+  "feedback_counterexample": {
+    "k": 0.01,
+    "z": 3.0,
+    "baseline_probability": 0.0013498980316300933,
+    "controlled_probability": 0.001400556700069369,
+    "feasible_feedback_ratio": 0.0373563449089188,
+    "deterministic_bound": 0.014885480127709086,
+    "cost": 2.5167503344476327e-05
+  },
+  "ess_gate_cost": 0.6019864021629681,
+  "status": "all deterministic checks passed"
+}

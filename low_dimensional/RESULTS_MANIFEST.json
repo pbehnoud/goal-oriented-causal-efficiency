@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "path_base": "experiments/low_dimensional",
+  "canonical_asset_command": "python experiments/low_dimensional/code/reproduce_assets.py --source reference",
+  "default_work_directory": "${GOCE_WORKDIR:-<repository>/work}/low_dimensional",
+  "numerical_input_selection": "GOCE_INPUTS=work (default) or reference only; no fallback",
+  "asset_input_selection": "--source reference or work; complete-set preflight",
+  "postprocessors": [
+    "code/make_submission_assets.py",
+    "code/make_figure_additions.py",
+    "code/check_delivery_uncertainty.py"
+  ],
+  "entries": [
+    {
+      "id": "gaussian_and_analytic",
+      "paper_claims_or_labels": [
+        "Gaussian benchmark; sm:gaussian-comparison; fig:gaussian-comparison; supplementary analytic identities"
+      ],
+      "recorded_inputs": [
+        "reference/results_final/analytic_checks.json"
+      ],
+      "recorded_fields": [
+        "linear_gaussian",
+        "indicator_comparison",
+        "remainder_identity",
+        "symmetric_event",
+        "conditional_projection",
+        "relative_rare_asymptotic",
+        "feedback_counterexample",
+        "ess_gate_cost"
+      ],
+      "generating_drivers": [
+        "code/validate_analytic.py"
+      ],
+      "generated_assets": [
+        "figures_added/gaussian_comparison.pdf",
+        "results_final/analytic_comparison.tex (optional standalone table from validate_analytic.py)"
+      ],
+      "scope": "Deterministic quadrature and analytic arithmetic; no nonlinear simulation."
+    },
+    {
+      "id": "fitting_and_window_grid",
+      "paper_claims_or_labels": [
+        "sm:systems; sm:grid-checks; fixed thresholds, fitting directions, noise scale and burn-in; largest window-only uplift refinements 0.0277/0.0144/0.0088"
+      ],
+      "recorded_inputs": [
+        "reference/results/dyad_independent_validation.json",
+        "reference/results/topographic_independent_validation.json",
+        "reference/results/spekf_independent_validation.json"
+      ],
+      "recorded_fields": [
+        "design",
+        "fitting",
+        "heldout",
+        "direct",
+        "refinement",
+        "approximations",
+        "archive_limit_crossings"
+      ],
+      "generating_drivers": [
+        "code/run_validation.py",
+        "code/audit_models.py",
+        "code/goce_estimator.py"
+      ],
+      "generated_assets": [],
+      "scope": "Original fitting ensemble and earlier independent validation/refinement. These direct rows are not final C tests. Legacy shape_diagnostic and noisy_goals fields are retained in reference only and omitted from fresh calculations."
+    },
+    {
+      "id": "matched_direction_costs",
+      "paper_claims_or_labels": [
+        "sec:score-baseline; tab:directions; fig:direction-comparison; 12 score/full comparisons and 1.70 percent maximum score excess"
+      ],
+      "recorded_inputs": [
+        "reference/results/dyad_calibrated_directions.json",
+        "reference/results/topographic_calibrated_directions.json",
+        "reference/results/spekf_calibrated_directions.json"
+      ],
+      "recorded_fields": [
+        "rows[label,method,J,reference_J,relative_excess_cost,empirical_relative_residual,validation]"
+      ],
+      "generating_drivers": [
+        "code/compare_directions.py (requires run_validation.py caches and fitting JSON)"
+      ],
+      "generated_assets": [
+        "tables_final/direction_costs.tex",
+        "figures_added/direction_costs.pdf"
+      ],
+      "scope": "Directions scalar-calibrated to identical empirical A targets; comparison is with best-found empirical solve, not proven optimal cost."
+    },
+    {
+      "id": "calibration_and_endpoint_ratios",
+      "paper_claims_or_labels": [
+        "fig:calibrated-goals; tab:calibrated-endpoints; sm:calibration-results; 30 conditional calibrations and endpoint ratios"
+      ],
+      "recorded_inputs": [
+        "reference/results_final/dyad_three_split_0.json",
+        "reference/results_final/topographic_three_split_0.json",
+        "reference/results_final/spekf_three_split_0.json"
+      ],
+      "recorded_fields": [
+        "calibration",
+        "comparisons"
+      ],
+      "generating_drivers": [
+        "code/run_three_split.py",
+        "code/ray_inference.py"
+      ],
+      "generated_assets": [
+        "tables_final/endpoint_main.tex",
+        "tables_final/endpoint_pointwise.tex",
+        "tables_final/calibration_dyad.tex",
+        "tables_final/calibration_topographic.tex",
+        "tables_final/calibration_spekf.tex",
+        "tables_final/diagnostics_dyad.tex",
+        "tables_final/diagnostics_topographic.tex",
+        "tables_final/diagnostics_spekf.tex",
+        "figures_final/eta_terminal.pdf",
+        "figures_final/eta_maximum.pdf"
+      ],
+      "scope": "A-fixed goals/directions; B-conditional asymptotic intervals. Endpoint rho is independently calculated from p_B, delta and J. D is a ratio of feasible-direction efficiencies."
+    },
+    {
+      "id": "occupation",
+      "paper_claims_or_labels": [
+        "fig:occupation-calibrated; exploratory occupation goals"
+      ],
+      "recorded_inputs": [
+        "reference/results_final/dyad_three_split_0.json",
+        "reference/results_final/topographic_three_split_0.json",
+        "reference/results_final/spekf_three_split_0.json"
+      ],
+      "recorded_fields": [
+        "calibration[goal=occupation]",
+        "test[goal=occupation]"
+      ],
+      "generating_drivers": [
+        "code/run_three_split.py"
+      ],
+      "generated_assets": [
+        "figures_added/occupation_calibrated.pdf"
+      ],
+      "scope": "Level values 0.5 and 0.9 are occupation fraction thresholds, not event probabilities."
+    },
+    {
+      "id": "direct_test_and_combined_uncertainty",
+      "paper_claims_or_labels": [
+        "fig:independent-uplift; sm:direct-tests; tab:combined-delivery; 18 direct tests, 5 test-only exclusions, 2 combined pointwise exclusions, 0 Bonferroni exclusions"
+      ],
+      "recorded_inputs": [
+        "reference/results_final/dyad_three_split_0.json",
+        "reference/results_final/topographic_three_split_0.json",
+        "reference/results_final/spekf_three_split_0.json",
+        "reference/results_final/delivery_uncertainty_check.json"
+      ],
+      "recorded_fields": [
+        "test",
+        "calibration[scale_se,derivative]",
+        "delivery_uncertainty_check.rows"
+      ],
+      "generating_drivers": [
+        "code/run_three_split.py",
+        "code/check_delivery_uncertainty.py"
+      ],
+      "generated_assets": [
+        "tables_final/direct_dyad.tex",
+        "tables_final/direct_topographic.tex",
+        "tables_final/direct_spekf.tex",
+        "tables_final/combined_delivery.tex",
+        "figures_added/independent_uplift.pdf"
+      ],
+      "scope": "C response intervals condition on the frozen A/B control. Achieved-shift lower bounds use individual binomial rectangles; combined B+C errors are asymptotic diagnostics. No C recalibration."
+    },
+    {
+      "id": "requested_shift_certificates",
+      "paper_claims_or_labels": [
+        "tab:requested-certificates; six simultaneous requested-shift efficiency lower bounds"
+      ],
+      "recorded_inputs": [
+        "reference/results_final/certified_targets.json"
+      ],
+      "recorded_fields": [
+        "results",
+        "familywise_coverage",
+        "policy",
+        "N_calibration",
+        "N_test"
+      ],
+      "generating_drivers": [
+        "code/run_certified_targets.py",
+        "code/ray_inference.py",
+        "code/check_final_certificates.py (arithmetic)"
+      ],
+      "generated_assets": [
+        "tables_final/certificates.tex"
+      ],
+      "scope": "1.5-times-request policy fixed before D; 12 marginal CP intervals at error 0.05/12; finite-sample guarantee for sampled Euler models."
+    },
+    {
+      "id": "topographic_repeats",
+      "paper_claims_or_labels": [
+        "Three calibration/test seed pairs with fixed topographic fitting directions"
+      ],
+      "recorded_inputs": [
+        "reference/results_final/topographic_three_split_0.json",
+        "reference/results_final/topographic_three_split_1.json",
+        "reference/results_final/topographic_three_split_2.json"
+      ],
+      "recorded_fields": [
+        "comparisons",
+        "seed_calibration",
+        "seed_test",
+        "source_sha256"
+      ],
+      "generating_drivers": [
+        "code/run_three_split.py --model topographic --replicate 0/1/2"
+      ],
+      "generated_assets": [
+        "tables_final/topographic_repeats.tex"
+      ],
+      "scope": "Replicate indices in filenames are 0/1/2; display pairs are 1/2/3. A is held fixed."
+    },
+    {
+      "id": "quantile_deformation",
+      "paper_claims_or_labels": [
+        "sm:shape; fig:quantile-shape; upper-tail gap ratios"
+      ],
+      "recorded_inputs": [
+        "reference/results_final/dyad_three_split_0.json",
+        "reference/results_final/topographic_three_split_0.json",
+        "reference/results_final/spekf_three_split_0.json"
+      ],
+      "recorded_fields": [
+        "shape"
+      ],
+      "generating_drivers": [
+        "code/run_three_split.py (500 paired bootstrap resamples; C reference reweighting)"
+      ],
+      "generated_assets": [
+        "tables_final/quantile_scale.tex",
+        "figures_final/quantile_shape.pdf"
+      ],
+      "scope": "Pointwise paired bootstrap, conditional on control selected using A/B; not simultaneous bands or pure translation proof."
+    },
+    {
+      "id": "initial_population",
+      "paper_claims_or_labels": [
+        "sm:nested; fig:initial-state-fraction"
+      ],
+      "recorded_inputs": [
+        "reference/results_final/nested_initial.json"
+      ],
+      "recorded_fields": [
+        "results",
+        "outer",
+        "inner",
+        "bootstrap",
+        "initial_seed",
+        "inner_seed",
+        "bootstrap_seed"
+      ],
+      "generating_drivers": [
+        "code/run_nested_initial.py"
+      ],
+      "generated_assets": [
+        "tables_final/nested_initial.tex",
+        "figures_added/initial_state_fraction.pdf"
+      ],
+      "scope": "Topographic model only: 512 outer states by 512 continuations, 1000 outer-state bootstrap resamples; local conditional-variance fraction, not finite-shift conditional cost."
+    },
+    {
+      "id": "whole_burnin_grid",
+      "paper_claims_or_labels": [
+        "sm:grid-checks; coupled SPEKF rare-maximum h,h/2,h/4 check"
+      ],
+      "recorded_inputs": [
+        "reference/results_final/full_grid_spekf.json"
+      ],
+      "recorded_fields": [
+        "rows",
+        "differences",
+        "N",
+        "seed",
+        "alpha",
+        "threshold"
+      ],
+      "generating_drivers": [
+        "code/check_full_grid.py"
+      ],
+      "generated_assets": [
+        "tables_final/full_grid.tex"
+      ],
+      "scope": "40000 paths, seed 480001; fixed A control/threshold; both burn-in and forecast refined; no continuous-time certificate transfer."
+    },
+    {
+      "id": "random_only_solver",
+      "paper_claims_or_labels": [
+        "Six nonlinear random-only start comparisons"
+      ],
+      "recorded_inputs": [
+        "reference/results_final/random_only_starts.json"
+      ],
+      "recorded_fields": [
+        "rows",
+        "seed"
+      ],
+      "generating_drivers": [
+        "code/check_random_only_starts.py"
+      ],
+      "generated_assets": [],
+      "scope": "Same fitting ensembles and targets; six random starts without default starts; best-found empirical comparisons only."
+    },
+    {
+      "id": "ray_derivatives_and_coverage",
+      "paper_claims_or_labels": [
+        "sm:ray-inference; reported Gaussian empirical coverages 0.940 and 0.935"
+      ],
+      "recorded_inputs": [
+        "reference/results_final/ray_inference_checks.json"
+      ],
+      "recorded_fields": [
+        "derivative_checks",
+        "gaussian_coverage",
+        "random_only_starts_relative_difference",
+        "seed"
+      ],
+      "generating_drivers": [
+        "code/test_ray_inference.py"
+      ],
+      "generated_assets": [],
+      "scope": "Seed 460001; 200 calibration ensembles of 20000 samples at each of p=0.3 and p=0.005. Derivatives-only option skips sampling."
+    },
+    {
+      "id": "goal_illustration",
+      "paper_claims_or_labels": [
+        "fig:goal-illustration"
+      ],
+      "recorded_inputs": [
+        "reference/illustrations/fig_goalgrid.pdf"
+      ],
+      "recorded_fields": [],
+      "generating_drivers": [
+        "illustrations/make_goalgrid_fig.py (optional simulation)",
+        "code/reproduce_assets.py (exact PDF copy)"
+      ],
+      "generated_assets": [
+        "figures_added/fig_goalgrid.pdf"
+      ],
+      "scope": "Illustrative clipped historical paths; published PDF copied exactly; no inferred production efficiencies."
+    },
+    {
+      "id": "sample_trajectories",
+      "paper_claims_or_labels": [
+        "fig:sample-trajectories"
+      ],
+      "recorded_inputs": [
+        "reference/illustrations/fig_trajectories.pdf"
+      ],
+      "recorded_fields": [],
+      "generating_drivers": [
+        "illustrations/make_trajectory_fig.py (optional simulation)",
+        "code/reproduce_assets.py (exact PDF copy)"
+      ],
+      "generated_assets": [
+        "figures_added/fig_trajectories.pdf"
+      ],
+      "scope": "Illustrative clipped paths, separate burn-in and display horizon; not production statistical evidence."
+    },
+    {
+      "id": "recorded_implementation_environment",
+      "paper_claims_or_labels": [
+        "Recorded numerical environment and original parity-check output"
+      ],
+      "recorded_inputs": [
+        "reference/results/environment.json",
+        "reference/results/implementation_checks.txt"
+      ],
+      "recorded_fields": [],
+      "generating_drivers": [
+        "code/test_implementation.py (current parity check)"
+      ],
+      "generated_assets": [],
+      "scope": "Historical environment metadata preserved unchanged; document-build metadata are historical. No current figure/table relies on those fields."
+    }
+  ]
+}
