@@ -4,7 +4,7 @@ Research code, examples, saved numerical results, and the manuscript for **Goal-
 
 GOCE asks how efficiently a specified intervention can change a chosen outcome in a structural stochastic model. It compares the minimum relative-entropy cost of the requested change with the minimum cost attainable through the allowed drift controls. The code fits a control direction, calibrates its amplitude on independent paths, and evaluates the frozen control on a fresh sample. A further independent test can provide a finite-sample lower confidence bound at the requested shift.
 
-![GOCE cost comparison and independent-sample workflow](docs/images/overview.pdf)
+![GOCE cost comparison and independent-sample workflow](docs/images/overview.png)
 
 The diagram is from the accompanying manuscript. 
 
