@@ -4,18 +4,17 @@ Research code, examples, saved numerical results, and the manuscript for **Goal-
 
 GOCE asks how efficiently a specified intervention can change a chosen outcome in a structural stochastic model. It compares the minimum relative-entropy cost of the requested change with the minimum cost attainable through the allowed drift controls. The code fits a control direction, calibrates its amplitude on independent paths, and evaluates the frozen control on a fresh sample. A further independent test can provide a finite-sample lower confidence bound at the requested shift.
 
-![GOCE cost comparison and independent-sample workflow](docs/images/overview.png)
+![GOCE cost comparison and independent-sample workflow](docs/images/overview.pdf)
 
-The diagram is from the accompanying manuscript. [Main paper](paper/main.pdf) · [Supplement](paper/supplement.pdf) · [Figure and table map](docs/RESULTS_MAP.md)
+The diagram is from the accompanying manuscript. 
 
 ## What is included
 
 | Directory | Contents |
 | --- | --- |
 | [examples/](examples/README.md) | A small Gaussian cost calculation and a separate fit/calibrate/test demonstration. |
-| [experiments/low_dimensional/](experiments/low_dimensional/README.md) | Dyad, topographic, and SPEKF-type models; fitting, calibration, certification, direction comparisons, and saved paper outputs. |
-| [experiments/lorenz96/](experiments/lorenz96/README.md) | Coupled stochastic Lorenz–96 studies, state and basis scaling, independent certificates, grid checks, and saved outputs. |
-| [paper/](paper/README.md) | Reviewed main paper and supplement, LaTeX sources, tables, and publication figures. |
+| [low_dimensional/](experiments/low_dimensional/README.md) | Dyad, topographic, and SPEKF-type models; fitting, calibration, certification, direction comparisons, and saved paper outputs. |
+| [lorenz96/](experiments/lorenz96/README.md) | Coupled stochastic Lorenz–96 studies, state and basis scaling, independent certificates, grid checks, and saved outputs. |
 | [docs/](docs/REPRODUCIBILITY.md) | Reproduction instructions, result provenance, and the mapping to the manuscript. |
 | `tests/` | Focused analytic and implementation checks. |
 | `scripts/` | Repository checks, environment reporting, and saved-output postprocessing. |
@@ -53,7 +52,6 @@ This reads the shipped records in `experiments/*/reference/` and writes generate
 python scripts/reproduce.py --mode archived --workdir ../goce-runs
 ```
 
-The exact publication figures and tables remain in `paper/`. Postprocessing reproduces their numerical content; figure typography and file bytes can differ with the rendering environment.
 
 ## Run the full experiments
 
